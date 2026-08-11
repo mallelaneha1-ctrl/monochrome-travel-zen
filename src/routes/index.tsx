@@ -15,7 +15,7 @@ export const Route = createFileRoute("/")({
       { property: "og:title", content: "TravelGenie — Your journey starts with AI" },
       {
         property: "og:description",
-        content: "AI-built travel itineraries, tailored to how you actually travel.",
+        content: "TravelGenie builds precise, personal travel itineraries with AI. Minimal, fast, effortless planning.",
       },
     ],
   }),

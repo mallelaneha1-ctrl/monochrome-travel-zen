@@ -77,20 +77,24 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "TravelGenie — AI Travel Planning" },
+      { title: "TravelGenie — Your journey starts with AI" },
       {
         name: "description",
-        content: "TravelGenie plans precise, personal itineraries with AI. Minimal, fast, effortless.",
+        content: "TravelGenie builds precise, personal travel itineraries with AI. Minimal, fast, effortless planning.",
       },
       { name: "author", content: "TravelGenie" },
-      { property: "og:title", content: "TravelGenie — AI Travel Planning" },
+      { property: "og:title", content: "TravelGenie — Your journey starts with AI" },
       {
         property: "og:description",
-        content: "TravelGenie plans precise, personal itineraries with AI.",
+        content: "TravelGenie builds precise, personal travel itineraries with AI. Minimal, fast, effortless planning.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:site", content: "@Lovable" },
+      { name: "twitter:title", content: "TravelGenie — Your journey starts with AI" },
+      { name: "twitter:description", content: "TravelGenie builds precise, personal travel itineraries with AI. Minimal, fast, effortless planning." },
+      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/f725bc627ec7456d9351081d178caa5a/id-preview-459fab4a--0ecdb476-0895-4bb8-9fd8-e908fa00cbfa.lovable.app-1786464559478.png" },
+      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/f725bc627ec7456d9351081d178caa5a/id-preview-459fab4a--0ecdb476-0895-4bb8-9fd8-e908fa00cbfa.lovable.app-1786464559478.png" },
     ],
     links: [
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
