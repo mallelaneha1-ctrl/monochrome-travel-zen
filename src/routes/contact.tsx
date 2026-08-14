@@ -134,9 +134,10 @@ function Contact() {
                 {error && <p className="text-sm text-secondary-foreground">{error}</p>}
                 <button
                   type="submit"
-                  className="w-full rounded-full border border-primary bg-primary px-6 py-3 text-sm font-medium text-primary-foreground transition-all duration-300 hover:bg-secondary-foreground hover:shadow-lift"
+                  disabled={loading}
+                  className="w-full rounded-full border border-primary bg-primary px-6 py-3 text-sm font-medium text-primary-foreground transition-all duration-300 hover:bg-secondary-foreground hover:shadow-lift disabled:opacity-50 disabled:cursor-not-allowed"
                 >
-                  Send Message
+                  {loading ? "Sending..." : "Send Message"}
                 </button>
               </form>
             )}
