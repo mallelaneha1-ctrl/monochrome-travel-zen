@@ -1,7 +1,7 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { AuthCard } from "@/components/site/AuthCard";
 
-export const Route = createFileRoute("/signin")({
+export const Route = createFileRoute("/sign-in")({
   head: () => ({
     meta: [
       { title: "Sign in to TravelGenie" },
@@ -19,10 +19,11 @@ function SignIn() {
       title="Welcome back"
       subtitle="Sign in to continue planning your next journey."
       submitLabel="Sign In"
+      mode="signin"
       footer={
         <span>
           New to TravelGenie?{" "}
-          <Link to="/signup" className="font-medium text-primary underline-offset-4 hover:underline">
+          <Link to="/sign-up" className="font-medium text-primary underline-offset-4 hover:underline">
             Create an account
           </Link>
         </span>

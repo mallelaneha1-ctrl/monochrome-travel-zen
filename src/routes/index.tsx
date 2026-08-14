@@ -70,7 +70,7 @@ function Index() {
             </p>
             <div className="mt-10 flex flex-wrap gap-4">
               <Link
-                to="/signup"
+                to="/sign-up"
                 className="rounded-full border border-primary bg-primary px-7 py-3 text-sm font-medium text-primary-foreground transition-all duration-300 hover:-translate-y-0.5 hover:bg-secondary-foreground hover:shadow-lift"
               >
                 Start Planning
@@ -142,7 +142,7 @@ function Index() {
             Free to start. No credit card. One conversation away from a full itinerary.
           </p>
           <Link
-            to="/signup"
+            to="/sign-up"
             className="mt-10 inline-block rounded-full border border-primary bg-primary px-7 py-3 text-sm font-medium text-primary-foreground transition-all duration-300 hover:-translate-y-0.5 hover:bg-secondary-foreground hover:shadow-lift"
           >
             Start Planning

@@ -1,6 +1,7 @@
 import { Link } from "@tanstack/react-router";
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
+import { useSession } from "@/hooks/useSession";
 
 const links = [
   { to: "/", label: "Home" },
@@ -10,6 +11,7 @@ const links = [
 
 export function Navbar() {
   const [open, setOpen] = useState(false);
+  const { user, loading } = useSession();
 
   return (
     <header className="sticky top-0 z-50 border-b border-border bg-background/90 backdrop-blur">
@@ -32,18 +34,31 @@ export function Navbar() {
         </div>
 
         <div className="hidden items-center gap-5 md:flex">
-          <Link
-            to="/signin"
-            className="text-sm text-secondary-foreground transition-colors hover:text-primary"
-          >
-            Sign In
-          </Link>
-          <Link
-            to="/signup"
-            className="rounded-full bg-primary px-5 py-2 text-sm font-medium text-primary-foreground transition-colors hover:bg-secondary-foreground"
-          >
-            Get Started
-          </Link>
+          {loading ? (
+            <span className="h-8 w-28 animate-pulse rounded-full bg-muted" />
+          ) : user ? (
+            <Link
+              to="/dashboard"
+              className="rounded-full bg-primary px-5 py-2 text-sm font-medium text-primary-foreground transition-colors hover:bg-secondary-foreground"
+            >
+              Dashboard
+            </Link>
+          ) : (
+            <>
+              <Link
+                to="/sign-in"
+                className="text-sm text-secondary-foreground transition-colors hover:text-primary"
+              >
+                Sign In
+              </Link>
+              <Link
+                to="/sign-up"
+                className="rounded-full bg-primary px-5 py-2 text-sm font-medium text-primary-foreground transition-colors hover:bg-secondary-foreground"
+              >
+                Get Started
+              </Link>
+            </>
+          )}
         </div>
 
         <button
@@ -59,7 +74,15 @@ export function Navbar() {
       {open && (
         <div className="border-t border-border bg-background px-6 py-4 md:hidden">
           <div className="flex flex-col gap-4">
-            {[...links, { to: "/signin", label: "Sign In" }, { to: "/signup", label: "Get Started" }].map(
+            {[
+              ...links,
+              ...(user
+                ? [{ to: "/dashboard", label: "Dashboard" }]
+                : [
+                    { to: "/sign-in", label: "Sign In" },
+                    { to: "/sign-up", label: "Get Started" },
+                  ]),
+            ].map(
               (l) => (
                 <Link
                   key={l.to}
