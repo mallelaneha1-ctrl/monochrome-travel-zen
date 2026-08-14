@@ -10,7 +10,7 @@ const contactSchema = z.object({
 });
 
 export const submitContactMessage = createServerFn({ method: "POST" })
-  .inputValidator((input) => contactSchema.parse(input))
+  .validator((input) => contactSchema.parse(input))
   .handler(async ({ data }) => {
     const url = process.env['SUPABASE_URL'];
     const key = process.env['SUPABASE_PUBLISHABLE_KEY'];
