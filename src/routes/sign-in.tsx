@@ -19,6 +19,7 @@ function SignIn() {
       title="Welcome back"
       subtitle="Sign in to continue planning your next journey."
       submitLabel="Sign In"
+      mode="signin"
       footer={
         <span>
           New to TravelGenie?{" "}

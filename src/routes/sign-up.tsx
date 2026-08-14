@@ -19,6 +19,7 @@ function SignUp() {
       title="Create your account"
       subtitle="Free to start. Your first itinerary takes about a minute."
       submitLabel="Get Started"
+      mode="signup"
       withName
       footer={
         <span>
