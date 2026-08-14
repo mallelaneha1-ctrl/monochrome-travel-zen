@@ -30,9 +30,9 @@ function Dashboard() {
         data ?? {
           id: user.id,
           email: user.email ?? null,
-          full_name: (user.user_metadata?.full_name as string) ?? null,
-          avatar_url: (user.user_metadata?.avatar_url as string) ?? null,
-          provider: (user.app_metadata?.provider as string) ?? "email",
+          full_name: (user.user_metadata?.['full_name'] as string) ?? null,
+          avatar_url: (user.user_metadata?.['avatar_url'] as string) ?? null,
+          provider: (user.app_metadata?.['provider'] as string) ?? "email",
         }
       );
     },
