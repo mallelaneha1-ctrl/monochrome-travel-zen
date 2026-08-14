@@ -23,7 +23,7 @@ function SignUp() {
       footer={
         <span>
           Already have an account?{" "}
-          <Link to="/signin" className="font-medium text-primary underline-offset-4 hover:underline">
+          <Link to="/sign-in" className="font-medium text-primary underline-offset-4 hover:underline">
             Sign in
           </Link>
         </span>

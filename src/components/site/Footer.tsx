@@ -28,7 +28,7 @@ export function Footer() {
               <Link to="/contact" className="text-primary-foreground/60 transition-colors hover:text-primary-foreground">
                 Contact
               </Link>
-              <Link to="/signin" className="text-primary-foreground/60 transition-colors hover:text-primary-foreground">
+              <Link to="/sign-in" className="text-primary-foreground/60 transition-colors hover:text-primary-foreground">
                 Sign In
               </Link>
             </div>

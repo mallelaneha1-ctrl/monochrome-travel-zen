@@ -33,13 +33,13 @@ export function Navbar() {
 
         <div className="hidden items-center gap-5 md:flex">
           <Link
-            to="/signin"
+            to="/sign-in"
             className="text-sm text-secondary-foreground transition-colors hover:text-primary"
           >
             Sign In
           </Link>
           <Link
-            to="/signup"
+            to="/sign-up"
             className="rounded-full bg-primary px-5 py-2 text-sm font-medium text-primary-foreground transition-colors hover:bg-secondary-foreground"
           >
             Get Started
@@ -59,7 +59,7 @@ export function Navbar() {
       {open && (
         <div className="border-t border-border bg-background px-6 py-4 md:hidden">
           <div className="flex flex-col gap-4">
-            {[...links, { to: "/signin", label: "Sign In" }, { to: "/signup", label: "Get Started" }].map(
+            {[...links, { to: "/sign-in", label: "Sign In" }, { to: "/sign-up", label: "Get Started" }].map(
               (l) => (
                 <Link
                   key={l.to}

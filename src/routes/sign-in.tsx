@@ -22,7 +22,7 @@ function SignIn() {
       footer={
         <span>
           New to TravelGenie?{" "}
-          <Link to="/signup" className="font-medium text-primary underline-offset-4 hover:underline">
+          <Link to="/sign-up" className="font-medium text-primary underline-offset-4 hover:underline">
             Create an account
           </Link>
         </span>
