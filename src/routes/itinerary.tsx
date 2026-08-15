@@ -30,7 +30,7 @@ export const Route = createFileRoute("/itinerary")({
       { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
-  component: ItineraryBuilder;
+  component: ItineraryBuilder,
 });
 
 const inputClass =
