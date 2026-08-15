@@ -38,6 +38,42 @@ export type Database = {
         }
         Relationships: []
       }
+      itineraries: {
+        Row: {
+          budget: string
+          created_at: string
+          days: number
+          destination: string
+          id: string
+          interests: string[]
+          plan: Json
+          travel_type: string
+          user_id: string
+        }
+        Insert: {
+          budget: string
+          created_at?: string
+          days: number
+          destination: string
+          id?: string
+          interests?: string[]
+          plan: Json
+          travel_type: string
+          user_id: string
+        }
+        Update: {
+          budget?: string
+          created_at?: string
+          days?: number
+          destination?: string
+          id?: string
+          interests?: string[]
+          plan?: Json
+          travel_type?: string
+          user_id?: string
+        }
+        Relationships: []
+      }
       profiles: {
         Row: {
           avatar_url: string | null
