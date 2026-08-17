@@ -11,7 +11,7 @@ export async function recommendDestinations(
   if (!apiKey) throw new Error("AI is not configured for this project.");
 
   const res = await fetch(
-    "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent",
+    "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.7-flash:generateContent",
     {
       method: "POST",
       headers: {
