@@ -6,6 +6,7 @@ import { useSession } from "@/hooks/useSession";
 const links = [
   { to: "/", label: "Home" },
   { to: "/itinerary", label: "AI Planner" },
+  { to: "/destinations", label: "Destinations" },
   { to: "/about", label: "About" },
   { to: "/contact", label: "Contact" },
 ];
